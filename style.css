@@ -140,6 +140,9 @@ svg{
     }
 }
 @media(max-width:600px){
+    #container{
+        height:100dvh;
+    }
     .joc{
         flex-direction:column;
         height:100dvh;
@@ -206,4 +209,5 @@ svg{
     #restartBtn{
         font-size: 1rem;
     }
+
 }
